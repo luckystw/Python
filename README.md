@@ -48,33 +48,7 @@ GEN-AI-Assignments-GitHub/
 | 12 | Seaborn | Relational, distribution, matrix, categorical, and regression plots; multi- and figure-level plots (uses `Housing.csv`) |
 | 13 | Data Analysis Workflow | Loading data from CSV, JSON, SQL, and the TMDB API; cleaning, feature preparation, univariate and bivariate analysis, insights (uses `supermarket_sales.csv`) |
 
-<details>
-<summary>Assignment 12 task breakdown</summary>
 
-- **Task 01:** Relational plot
-- **Task 02:** Line plot as scatter and facet
-- **Task 03:** Distribution plot
-- **Task 04:** Bivariate distribution plot
-- **Task 05:** Matrix plots (pair plot and correlation heatmap)
-- **Task 06:** Categorical plot
-- **Task 07:** Regression plot
-- **Task 08:** Multi- and figure-level plots
-
-</details>
-
-<details>
-<summary>Assignment 13 task breakdown</summary>
-
-- **Task 01:** Load data from a CSV file
-- **Task 02:** Load data from a JSON file
-- **Task 03:** Query data from a SQL (SQLite) database
-- **Task 04:** Collect movie data from the TMDB API and export to CSV
-- **Task 05:** Understand the data (structure, types, dimensions, missing values)
-- **Task 06:** Data cleaning
-- **Task 07:** Feature preparation (encoding and formatting)
-- **Task 08:** Univariate analysis
-- **Task 09:** Bivariate analysis
-- **Task 10:** Insights and observations
 
 </details>
 
