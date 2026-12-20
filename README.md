@@ -20,6 +20,7 @@ GEN-AI-Assignments-GitHub/
 ├── assignment-12/   # Seaborn
 ├── assignment-13/   # End-to-end data analysis workflow
 ├── assignment-14/   # Feature engineering and preprocessing
+├── assignment-15/   # Machine learning models and evaluation
 ├── README.md
 └── .gitignore
 ```
@@ -48,7 +49,13 @@ GEN-AI-Assignments-GitHub/
 | 11 | Matplotlib | Line, scatter, bar (grouped and stacked), histogram, and pie charts; sales data visualization |
 | 12 | Seaborn | Relational, distribution, matrix, categorical, and regression plots; multi- and figure-level plots (uses `Housing.csv`) |
 | 13 | Data Analysis Workflow | Loading data from CSV, JSON, SQL, and the TMDB API; cleaning, feature preparation, univariate and bivariate analysis, insights (uses `supermarket_sales.csv`) |
+
+### Machine Learning
+
+| # | Topic | Exercises |
+|---|-------|-----------|
 | 14 | Feature Engineering and Preprocessing | New and text-derived features, one-hot encoding, standardization, normalisation, `ColumnTransformer`, preprocessing `Pipeline` (uses `college.csv`) |
+| 15 | Machine Learning Models and Evaluation | Linear and logistic regression, Naive Bayes, KNN, regression and classification metrics, overfitting and underfitting, bias and variance (uses `college.csv`) |
 
 <details>
 <summary>Assignment 12 task breakdown</summary>
@@ -90,6 +97,20 @@ GEN-AI-Assignments-GitHub/
 - **Task 05:** Normalisation (Min-Max vs standard scaling)
 - **Task 06:** Column transformer
 - **Task 07:** Preprocessing pipeline
+
+</details>
+
+<details>
+<summary>Assignment 15 task breakdown</summary>
+
+- **Task 01:** Linear regression
+- **Task 02:** Logistic regression
+- **Task 03:** Naive Bayes classifier
+- **Task 04:** K-nearest neighbors
+- **Task 05:** Regression evaluation metrics
+- **Task 06:** Classification evaluation metrics
+- **Task 07:** Overfitting and underfitting
+- **Task 08:** Bias and variance
 
 </details>
 
